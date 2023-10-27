@@ -22,6 +22,6 @@ $git commit -a -m "Release version 0.1.0"
 $git tag -a v0.1.0 -m "Release version 0.1.0"
 $./mvnw versions:set -DgenerateBackupPoms=false -DnewVersion=0.2.0-SNAPSHOT
 $git commit -a -m "Next development version"
-$git push upstream main
-$git push upstream v0.1.0
+$git push origin main
+$git push origin v0.1.0
 ```
