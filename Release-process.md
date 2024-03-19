@@ -1,7 +1,7 @@
 # Part 1: Prepare the release
 
 1. Update the main `pom.xml` with milestone/release versions of Spring snapshot dependencies and upgrade other dependencies if needed. 
-2. Run a full build with `./mvnw clean install verify`
+2. Run a full build with `./mvnw clean install`
 3. Commit and push the changes in `pom.xml` with a message like: `Prepare release 0.1.0`
 
 # Part 2: Perform the release
